@@ -1,0 +1,39 @@
+{
+    "firstName":"Batshal",
+    "lastName":"Shrestha",
+    "studentID":22050965,
+    "courseCode":3639,
+    "courseName":"Bachelor of Information and Communications Technology",
+    "sesmesterTakenAlready":["AUT23","SPR23","AUT24","SPR24","AUT25"],
+    "subjectsTakenPerSemester":[
+        {
+            "semester":"AUT23",
+            "subjectCode":["COMP1005","MATH1038","INFO1003","HUMN1013"],
+            "name":["Programming Fundamentals",
+                    "Mathematics for Computing",
+                    "Professional Practice, Communication and Ethics",
+                    "Contextualising Indigenous Australia"]
+
+        },
+
+        {
+            "semester":"SPR23",
+            "subjectCode":["COMP2004","COMP2021","INFS2001","COMP2015"],
+            "name":["Computer Networking",
+                    "Software Engineering Fundamentals",
+                    "Database Design and Developtment",
+                    "Programming Techniques"]
+
+        },
+
+        {
+            "semester":"AUT24",
+            "subjectCode":["COMP3007","COMP2027","MATH1006","COMP3012"],
+            "name":["Computer Networks and Internets",
+                    "Cyber Security",
+                    "Discrete Mathematics",
+                    "Introduction to Cloud Computing"]
+
+        }
+    ]
+}

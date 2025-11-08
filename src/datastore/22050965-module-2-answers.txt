@@ -1,0 +1,6 @@
+1. Explain the basic principles of public key encryption. How does it differ from symmetric key cryptography?
+Public key encryption uses a pair of keys, public key and private key. Public key is shared openly to encrypt messeges or verify signatures whereas private key is kept confidential and used to decrypt messages or sign documents.
+If message needs to be sent privately, the sender needs to obtain recipient's public key and encrypt the messages using public key. The encrypted message is sent communicated over the network. To decrypt the message the message, the recipient uses their private key which can recover the original plaintext.
+Symmetric key cryptography is faster and more efficient than Asymmetric key cryptography. We use one shared key to encrypt and decrypt the data in symmetric key cryptography rather than two. It is easier to distribute public key whereas it can be risky to share the key in symmetric key cryptography.
+2. List three real-world applications of public key cryptography/encryption.
+Three Real-World Applications of public key cryptography/encryption are email encryption, cyptocurrencies and secure web browsing.

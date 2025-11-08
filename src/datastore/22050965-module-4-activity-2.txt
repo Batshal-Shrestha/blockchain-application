@@ -1,0 +1,4 @@
+Block mined:  
+00002ac65a09da3b9c43d0d224fd1501c9bdd4adafbf3b12b71c7ad0be98791c
+nonce: 71749
+difficulty: 4
